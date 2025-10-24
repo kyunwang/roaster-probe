@@ -7,7 +7,7 @@
   "dependencies": {
     "@hono/node-server": "1.13.4",
     "@hono/node-ws": "1.0.4",
-    "hono": "4.6.8"
+    "hono": "4.10.3"
   },
   "devDependencies": {
     "@biomejs/biome": "1.9.4",

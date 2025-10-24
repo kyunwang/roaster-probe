@@ -10,13 +10,13 @@ importers:
     dependencies:
       '@hono/node-server':
         specifier: 1.13.4
-        version: 1.13.4(hono@4.6.8)
+        version: 1.13.4(hono@4.10.3)
       '@hono/node-ws':
         specifier: 1.0.4
-        version: 1.0.4(@hono/node-server@1.13.4(hono@4.6.8))
+        version: 1.0.4(@hono/node-server@1.13.4(hono@4.10.3))
       hono:
-        specifier: 4.6.8
-        version: 4.6.8
+        specifier: 4.10.3
+        version: 4.10.3
     devDependencies:
       '@biomejs/biome':
         specifier: 1.9.4
@@ -249,8 +249,8 @@ packages:
   get-tsconfig@4.8.1:
     resolution: {integrity: sha512-k9PN+cFBmaLWtVz29SkUoqU5O0slLuHJXt/2P+tMVFT+phsSGXGkp9t3rQIqdz0e+06EHNGs3oM6ZX1s2zHxRg==}
 
-  hono@4.6.8:
-    resolution: {integrity: sha512-f+2Ec9JAzabT61pglDiLJcF/DjiSefZkjCn9bzm1cYLGkD5ExJ3Jnv93ax9h0bn7UPLHF81KktoyjdQfWI2n1Q==}
+  hono@4.10.3:
+    resolution: {integrity: sha512-2LOYWUbnhdxdL8MNbNg9XZig6k+cZXm5IjHn2Aviv7honhBMOHb+jxrKIeJRZJRmn+htUCKhaicxwXuUDlchRA==}
     engines: {node: '>=16.9.0'}
 
   resolve-pkg-maps@1.0.0:
@@ -382,13 +382,13 @@ snapshots:
   '@esbuild/win32-x64@0.19.12':
     optional: true
 
-  '@hono/node-server@1.13.4(hono@4.6.8)':
+  '@hono/node-server@1.13.4(hono@4.10.3)':
     dependencies:
-      hono: 4.6.8
+      hono: 4.10.3
 
-  '@hono/node-ws@1.0.4(@hono/node-server@1.13.4(hono@4.6.8))':
+  '@hono/node-ws@1.0.4(@hono/node-server@1.13.4(hono@4.10.3))':
     dependencies:
-      '@hono/node-server': 1.13.4(hono@4.6.8)
+      '@hono/node-server': 1.13.4(hono@4.10.3)
       ws: 8.18.0
     transitivePeerDependencies:
       - bufferutil
@@ -431,7 +431,7 @@ snapshots:
     dependencies:
       resolve-pkg-maps: 1.0.0
 
-  hono@4.6.8: {}
+  hono@4.10.3: {}
 
   resolve-pkg-maps@1.0.0: {}
 
